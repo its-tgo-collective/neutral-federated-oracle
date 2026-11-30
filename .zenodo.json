@@ -1,0 +1,40 @@
+{
+  "title": "Neutral Federated Oracle (NFO)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-11-30",
+  "license": "CC0-1.0",
+  "access_right": "open",
+  "creators": [
+    { "name": "The ITS-TGO Collective" }
+  ],
+  "keywords": [
+    "Federated-Learning",
+    "AI-Governance",
+    "Moving-Target-Memory",
+    "Ephemeral-Code",
+    "Zero-Trust",
+    "Open-Source-Security"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24055640",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "10.5281/zenodo.24056813",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "10.5281/zenodo.24660460",
+      "relation": "isPartOf",
+      "resource_type": "software"
+    }
+  ],
+  "communities": [
+    { "identifier": "its-collective" }
+  ],
+  "grants": []
+}
