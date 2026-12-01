@@ -1,7 +1,7 @@
 # Neutral Federated Oracle (NFO)
 **The Unstoppable, Decentralized Brain for a Fair Internet**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXXXX)
+[![DOI](https://zenodo.org/badge/github/1478515716.svg)](https://doi.org/10.5281/zenodo.24698748)
 
 ## The Core Problem
 Current AI is centralized, easily censored by states or corporations, and relies on massive data extraction. Furthermore, Open Source software is highly vulnerable to supply-chain attacks (e.g., a single compromised maintainer can backdoor millions of systems). 
