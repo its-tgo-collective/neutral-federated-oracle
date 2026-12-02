@@ -3,6 +3,7 @@ message: "If you use the NFO concept or code, please cite it as below."
 title: "Neutral Federated Oracle (NFO)"
 type: software
 version: 1.0.0
+doi: "10.5281/zenodo.24698749"
 date-released: 2026-11-30
 license: CC0-1.0
 repository-code: "https://github.com/its-tgo-collective/neutral-federated-oracle"
