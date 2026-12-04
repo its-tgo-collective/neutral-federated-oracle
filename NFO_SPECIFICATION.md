@@ -23,7 +23,7 @@ Because anyone can join the network, we must prevent bad actors from poisoning t
 *   The NFO uses BFT algorithms to ignore outliers. If 1,000 nodes send a correct update and 3 nodes send malicious data, the network mathematically filters out the malicious nodes.
 *   Furthermore, every node requires a valid ITS Aura. Bots or compromised servers without human backing cannot participate in the training.
 
-## 5. The Compute Zugzwang (Early Node Incentive)
+## 5. The Compute Threshold (Early Node Incentive)
 To train the decentralized AI (NFO), we need compute. The network cannot start without early contributors.
 *   **Proof of Early Contribution (PoEC):** The first 10,000 devices that provide compute for the NFO receive a 5x multiplier on their Aura-Seed rewards.
 *   **The Trap for Latecomers:** Once the NFO reaches a critical mass (e.g., 1 million nodes), the reward drops to a baseline. If a user waits, their compute is no longer needed, and they lose their stake in the network. The system forces users to move *now*.
