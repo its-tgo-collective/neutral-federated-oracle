@@ -24,3 +24,13 @@ The NFO is the cognitive layer of a five-part ecosystem:
 3.  **[ITS Art & NFT Protocol](https://doi.org/10.5281/zenodo.24093654):** Allows artists to train the AI without their art being stolen.
 4.  **[Do-Not-Sense Mesh](https://doi.org/10.5281/zenodo.24660460):** Provides the physical privacy layer for human contributors.
 5.  **NFO (This Repo):** The decentralized brain that processes and validates information without a central server.
+
+## License
+
+- Concept and philosophical texts (e.g. MANIFESTO.md, ECOSYSTEM_MAP.md): CC0-1.0
+- Specifications, reference implementations, contracts, .seal and Z6 definitions:
+  ITS Public License v1.2.0 (see LICENSE.md)
+- Names "ITS", "TGO", "Aura", "Z6": trademarks of The ITS Collective; no
+  trademark license granted
+
+See NOTICE.md for licensor identification, Core Intent, and contract addresses.
