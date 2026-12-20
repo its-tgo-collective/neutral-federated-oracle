@@ -1,0 +1,35 @@
+# NOTICE
+
+Repository: neutral-federated-oracle
+Release: 1.3.0 (2026-12-20)
+
+## Licensor and legal identification (to be completed)
+
+- Original Creator: <name>
+- Interim Steward (if no legal entity is registered): <name>
+- Legal entity of The ITS Collective (if registered): <name>
+- Legal form: <e.V. / eG / Stiftung / other>
+- Registered seat: <street, postal code, city, country>
+- Registration number: <number, if any>
+- Authorized representative(s): <name(s)>
+
+## Core Intent (to be completed)
+
+<original philosophical intent and core purpose of the Work at the time of
+creation>
+
+## Smart Contract addresses (to be completed)
+
+- ITSRoyaltyEngine: 0x…
+- ITSSauLedger: 0x…
+- ITSQuoteEngine: 0x…
+- TGO Governance / Multi-Sig: 0x…
+
+## License mapping
+
+- Concept and philosophical texts (NFO_SPECIFICATION.md concept sections,
+  ESCP_CONTAINMENT_SPEC.md, README.md): CC0-1.0
+- Specifications, reference implementations, contracts, .seal and Z6 definitions:
+  ITS Public License v1.2.0 (see LICENSE.md)
+- Names "ITS", "TGO", "Aura", "Z6": trademarks of The ITS Collective; no
+  trademark license granted
