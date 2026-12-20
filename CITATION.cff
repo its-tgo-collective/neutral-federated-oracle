@@ -1,14 +1,14 @@
 cff-version: 1.2.0
-message: "If you use the NFO concept or code, please cite it as below."
+message: "If you use the NFO concept or specification, please cite it as below."
 title: "Neutral Federated Oracle (NFO)"
 type: software
-version: 1.2.0
-doi: "10.5281/zenodo.24698749"
-date-released: "2026-12-12"
-license: CC0-1.0
-repository-code: "https://github.com/its-tgo-collective/neutral-federated-oracle"
 authors:
   - name: "The ITS-TGO Collective"
+version: 1.3.0
+doi: "10.5281/zenodo.24698749"
+date-released: "2026-12-20"
+license: CC0-1.0
+repository-code: "https://github.com/its-tgo-collective/neutral-federated-oracle"
 references:
   - type: generic
     title: "Individual Tech Seal (ITS)"
@@ -19,3 +19,6 @@ references:
   - type: software
     title: "Do-Not-Sense Mesh (DNS-Mesh)"
     doi: "10.5281/zenodo.24660460"
+  - type: software
+    title: "ITS Art & NFT Protocol"
+    doi: "10.5281/zenodo.24093654"
