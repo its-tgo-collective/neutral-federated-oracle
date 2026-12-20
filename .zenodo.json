@@ -1,40 +1,52 @@
 {
   "title": "Neutral Federated Oracle (NFO)",
+  "description": "Decentralized, federated AI containment and attestation specification: Ephemeral Sandbox & Containment Protocol (ESCP / Sisyphus-Sandbox, Shadow C2, Data Diode, Physical Layer Spoofing), Autonomous Idea & Threat Routing (AITR), Usage Oracle measurement inside containment, canary/watermark and Zero-Knowledge inclusion proofs, and rebuttable Multi-Eye Usage Attestation. Concept and philosophical texts are released under CC0-1.0; specifications, reference implementations, contracts, and protocol definitions are released under the ITS Public License v1.2.0 (see LICENSE.md and NOTICE.md).",
   "upload_type": "software",
-  "version": "1.0.0",
-  "publication_date": "2026-11-30",
+  "version": "1.3.0",
+  "publication_date": "2026-12-20",
+  "language": "eng",
   "license": "CC0-1.0",
   "access_right": "open",
   "creators": [
-    { "name": "The ITS-TGO Collective" }
+    {
+      "name": "The ITS-TGO Collective"
+    }
   ],
   "keywords": [
-    "Federated-Learning",
-    "AI-Governance",
-    "Moving-Target-Memory",
-    "Ephemeral-Code",
-    "Zero-Trust",
-    "Open-Source-Security"
+    "ai-containment",
+    "ephemeral-sandbox",
+    "sisyphus-sandbox",
+    "shadow-c2",
+    "data-diode",
+    "physical-layer-spoofing",
+    "usage-oracle",
+    "zero-knowledge-proof",
+    "canary-watermark",
+    "federated-oracle",
+    "idea-routing",
+    "multi-eye-attestation"
   ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.24055640",
-      "relation": "isPartOf",
-      "resource_type": "other"
+      "relation": "references",
+      "resource_type": "software"
     },
     {
       "identifier": "10.5281/zenodo.24056813",
-      "relation": "isPartOf",
+      "relation": "references",
       "resource_type": "other"
     },
     {
       "identifier": "10.5281/zenodo.24660460",
-      "relation": "isPartOf",
+      "relation": "references",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.24093654",
+      "relation": "references",
       "resource_type": "software"
     }
   ],
-  "communities": [
-    { "identifier": "its-collective" }
-  ],
-  "grants": []
+  "notes": "Concept and philosophical texts: CC0-1.0. Specifications, reference implementations, contracts, and protocol definitions: ITS Public License v1.2.0 (see LICENSE.md and NOTICE.md). Names ITS, TGO, Aura, Z6 are reserved trademarks."
 }
