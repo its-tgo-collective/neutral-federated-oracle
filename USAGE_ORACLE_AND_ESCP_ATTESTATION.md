@@ -1,8 +1,8 @@
 # NFO Usage Oracle & ESCP Attestation Specification
 
-Status: Draft – Unreleased
-Baseline: NFO v1.2.0 (Concept DOI: 10.5281/zenodo.24698749)
-Date-Baseline: 2026-12-12
+Status: Released
+Baseline: NFO v1.3.0 (Concept DOI: 10.5281/zenodo.24698749)
+Date-Baseline: 2026-12-20
 
 ## 1. Purpose
 Defines how AI token usage and derived idea or input usage are measured inside
