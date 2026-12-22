@@ -3,6 +3,11 @@
 Repository: neutral-federated-oracle
 Release: 1.3.0 (2026-12-20)
 
+## Record Identifiers
+
+- Version DOI (v1.3.0): 10.5281/zenodo.25455312
+- Concept DOI: 10.5281/zenodo.24698749
+
 ## Licensor and legal identification (to be completed)
 
 - Original Creator: <name>
