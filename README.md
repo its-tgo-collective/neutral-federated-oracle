@@ -2,7 +2,8 @@
 
 **The Unstoppable, Decentralized Brain for a Fair Internet**
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24698749-blue)](https://doi.org/10.5281/zenodo.24698749)
+[![Version DOI](https://img.shields.io/badge/Version%20DOI-10.5281%2Fzenodo.25455312-blue)](https://doi.org/10.5281/zenodo.25455312)
+[![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.24698749-lightgrey)](https://doi.org/10.5281/zenodo.24698749)
 
 ## The Core Problem
 
@@ -37,3 +38,12 @@ The NFO is the cognitive layer of a five-part ecosystem:
 - Names "ITS", "TGO", "Aura", "Z6": trademarks of The ITS Collective; no trademark license granted
 
 See NOTICE.md for licensor identification, Core Intent, and contract addresses.
+
+## Resources
+
+- NFO v1.3.0 (Version DOI): [10.5281/zenodo.25455312](https://doi.org/10.5281/zenodo.25455312)
+- NFO Concept (Concept DOI, always latest): [10.5281/zenodo.24698749](https://doi.org/10.5281/zenodo.24698749)
+- Individual Tech Seal (ITS): [10.5281/zenodo.24055640](https://doi.org/10.5281/zenodo.24055640)
+- TGO Framework: [10.5281/zenodo.24056813](https://doi.org/10.5281/zenodo.24056813)
+- DNS-Mesh: [10.5281/zenodo.24660460](https://doi.org/10.5281/zenodo.24660460)
+- ITS Art & NFT Protocol: [10.5281/zenodo.24093654](https://doi.org/10.5281/zenodo.24093654)
