@@ -31,6 +31,14 @@ The NFO is the cognitive layer of a five-part ecosystem:
 4. [Do-Not-Sense Mesh](https://github.com/its-tgo-collective/do-not-sense-mesh): Provides the physical privacy layer for human contributors.
 5. **NFO (This Repo):** The decentralized brain that processes and validates information without a central server.
 
+### Usage Markers & Standalone Provenance
+
+UsageMarkers for `.seal`-protected data can be produced today without the
+TGO network using `../individual-tech-seal-and-framework/prototypes/seal-provenance-token/`
+(PQC-encrypted log store, ML-DSA-65 signatures). The prototype exports a
+Merkle root that can later be anchored on the Storage Chain via NFO
+attestation (`StorageChain::anchor_merkle_root`).
+
 ## License
 
 - Concept and philosophical texts (e.g. MANIFESTO.md, ECOSYSTEM_MAP.md): CC0-1.0
