@@ -33,3 +33,17 @@ Defines how AI token usage and derived idea or input usage are measured inside t
 - NFO measures and attests facts.
 - TGO evaluates impact/feasibility norms.
 - ITS handles SAU quote, escrow, royalty split, and payout.
+
+## 7. Merkle-Root Anchoring & Standalone Usage Markers
+
+1. UsageMarkers produced by the standalone prototype are encrypted at
+   rest with ML-KEM-768 + XChaCha20-Poly1305 and signed with ML-DSA-65.
+2. The prototype computes a SHA3-256 Merkle root over all log entries
+   per epoch.
+3. When the TGO network is available, the Merkle root is anchored on the
+   Storage Chain via NFO attestation:
+   `StorageChain::anchor_merkle_root(root, epoch)`.
+4. No raw payloads, no end-user identifiers, no network egress from the
+   prototype.
+5. ViolationMarker issuance remains gated by Multi-Eye Phases 1–4 and
+   is not triggered by the prototype.
