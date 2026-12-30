@@ -38,3 +38,11 @@ creation>
   ITS Public License v1.2.0 (see LICENSE.md)
 - Names "ITS", "TGO", "Aura", "Z6": trademarks of The ITS Collective; no
   trademark license granted
+
+## Provenance & Attestation References
+
+- Process spec: ../individual-tech-seal-and-framework/PROVENANCE_ATTESTATION_AND_PUBLIC_REGISTRY_SPEC.md
+- Standalone usage markers: ../individual-tech-seal-and-framework/prototypes/seal-provenance-token/
+- Registry escalation guardrail: no registry publication or network
+  consequence before private notice, response/Counter-Quorum, and
+  confirmed Multi-Eye finding.
